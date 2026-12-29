@@ -64,7 +64,7 @@
       }
 
       &:has(.titleWrapper) {
-        width: 400px;
+        width: 440px;
       }
 
       &:has(.acCount) {
@@ -83,12 +83,14 @@
       gap: 24px;
 
       .titleMain {
+        flex: 0 0 320px;
         display: flex;
         align-items: center;
         gap: 12px;
       }
 
       .title {
+        flex: 0 0 276px;
         display: flex;
         align-items: center;
         gap: 16px;
