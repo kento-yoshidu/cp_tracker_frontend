@@ -24,6 +24,10 @@ const TAG_COLORS: Record<string, TagColor> = {
     bg: "linear-gradient(135deg, #0891b2, #0284c7)",
     text: "#fff",
   },
+  ゴールから辿る: {
+    bg: "linear-gradient(135deg, #0891b2, #0284c7)",
+    text: "#fff",
+  },
 
   // 最短経路
   最短経路: { bg: "linear-gradient(135deg, #1d4ed8, #4338ca)", text: "#fff" },
@@ -135,6 +139,11 @@ const TAG_COLORS: Record<string, TagColor> = {
   座標圧縮: { bg: "linear-gradient(135deg, #059669, #0891b2)", text: "#fff" },
   回転: { bg: "linear-gradient(135deg, #059669, #0891b2)", text: "#fff" },
   配列の比較: { bg: "linear-gradient(135deg, #059669, #0891b2)", text: "#fff" },
+  構築系: { bg: "linear-gradient(135deg, #059669, #0891b2)", text: "#fff" },
+  固定長区間のスライド: {
+    bg: "linear-gradient(135deg, #059669, #0891b2)",
+    text: "#fff",
+  },
 
   // 数学
   math: { bg: "linear-gradient(135deg, #db2777, #be185d)", text: "#fff" },
@@ -187,6 +196,10 @@ const TAG_COLORS: Record<string, TagColor> = {
     text: "#fff",
   },
   文字の出現回数: {
+    bg: "linear-gradient(135deg, #c2410c, #b91c1c)",
+    text: "#fff",
+  },
+  文字の出現位置: {
     bg: "linear-gradient(135deg, #c2410c, #b91c1c)",
     text: "#fff",
   },
