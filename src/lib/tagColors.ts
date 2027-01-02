@@ -28,6 +28,12 @@ const TAG_COLORS: Record<string, TagColor> = {
     bg: "linear-gradient(135deg, #0891b2, #0284c7)",
     text: "#fff",
   },
+  二部グラフ: { bg: "linear-gradient(135deg, #0891b2, #0284c7)", text: "#fff" },
+  最大流問題: { bg: "linear-gradient(135deg, #0891b2, #0284c7)", text: "#fff" },
+  "Ford-Fulkerson法": {
+    bg: "linear-gradient(135deg, #0891b2, #0284c7)",
+    text: "#fff",
+  },
 
   // 最短経路
   最短経路: { bg: "linear-gradient(135deg, #1d4ed8, #4338ca)", text: "#fff" },
@@ -144,6 +150,10 @@ const TAG_COLORS: Record<string, TagColor> = {
     bg: "linear-gradient(135deg, #059669, #0891b2)",
     text: "#fff",
   },
+  基本アルゴリズム: {
+    bg: "linear-gradient(135deg, #059669, #0891b2)",
+    text: "#fff",
+  },
 
   // 数学
   math: { bg: "linear-gradient(135deg, #db2777, #be185d)", text: "#fff" },
@@ -203,6 +213,7 @@ const TAG_COLORS: Record<string, TagColor> = {
     bg: "linear-gradient(135deg, #c2410c, #b91c1c)",
     text: "#fff",
   },
+  括弧列: { bg: "linear-gradient(135deg, #c2410c, #b91c1c)", text: "#fff" },
 
   // データ構造
   "segment-tree": {
